@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GitHub Basics</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>GitHub Basics</h1>
+    <p>Welcome to the GitHub Basics project. This page shows the most important things you need to know about GitHub and how to share your work.</p>
+
+    <section class="cards">
+      <article class="card">
+        <h2>1. Git Commands</h2>
+        <p>Learn the commands for creating and updating repositories.</p>
+        <button data-topic="commands">Show details</button>
+      </article>
+      <article class="card">
+        <h2>2. Branches</h2>
+        <p>Understand why branches help you work safely.</p>
+        <button data-topic="branches">Show details</button>
+      </article>
+      <article class="card">
+        <h2>3. Pull Requests</h2>
+        <p>See how pull requests let you share changes and review code.</p>
+        <button data-topic="pullRequests">Show details</button>
+      </article>
+      <article class="card">
+        <h2>4. README</h2>
+        <p>Learn how README files explain your project.</p>
+        <button data-topic="readme">Show details</button>
+      </article>
+    </section>
+
+    <section class="details" id="details">
+      <h2>Topic details</h2>
+      <p class="text">Click one of the buttons above to see more information about GitHub basics.</p>
+    </section>
+
+    <section class="quiz">
+      <h2>Quick quiz</h2>
+      <p>Choose the correct Git command to upload your code to GitHub.</p>
+      <div class="quiz-options">
+        <button data-answer="wrong">git init</button>
+        <button data-answer="right">git push</button>
+        <button data-answer="wrong">git status</button>
+      </div>
+      <p class="quiz-result" id="quizResult"></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
